@@ -94,6 +94,9 @@ class SubjectType(StrEnum, Enum):
 @unique
 class Mode(StrEnum):
     readwrite = "READWRITE"
+    readonly = "READONLY"
+    import_mode = "IMPORT"
+    forward = "FORWARD"
 
 
 @functools.total_ordering
